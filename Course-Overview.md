@@ -19,11 +19,12 @@ The Institute of Design instills in its students to think strategically about a 
 * to know how to define an MVP and then create an informed backlog of work to support the goal of a solution
 * to know how to use agile tools to make all work visible, communicate in real-time and increase velocity for more informed outcomes
 
-**Semester Breakdown **(may change)
-Weeks 1 to 4 : Exploring and reframing a problem
-Weeks 5 to 8 : Defining a minimum viable solution and roadmap
-Weeks 9 to 12 : Creating a prioritized backlog of work
-Weeks 12 to 16 : Developing a minimum viable prototype
+****Semester Breakdown ***
+(may change)
+* Weeks 1 to 4 : Exploring and reframing a problem
+* Weeks 5 to 8 : Defining a minimum viable solution and roadmap
+* Weeks 9 to 12 : Creating a prioritized backlog of work
+* Weeks 12 to 16 : Developing a minimum viable prototype
 
 **Enrollment Criteria**
 • Second-year graduate students preferred
