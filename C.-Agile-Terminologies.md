@@ -19,7 +19,7 @@ _Product Roadmap_ - How a product will evolve over time to a desired end point. 
 
 _Minimum Viable Product :_ a solution that has the minimum desired value that can be consumed by users. With user feedback the MVP is iterated over time and existing capabilities are deepened, or new capabilities are added.
 
-_Release : _ A market-ready product. Releases may be on a regular release cadence, or if DevOps that focuses on continual integration, a release can be "dropped" at any time to market.
+_Release :_ a market-ready product. Releases may be on a regular release cadence, or if DevOps that focuses on continual integration, a release can be "dropped" at any time to market.
 
 
 **Velocity**
@@ -28,7 +28,7 @@ _Scrum :_ a framework for managing work for teams who break work into actions th
 
 _Standup :_ a short 5 to 15-minute meeting by a team to share daily commitments, potential challenges as well as to coordinate efforts to resolve difficult and/or time-consuming issues.
 
-_Sprint : _ a unit of time measured in 1 to 4 weeks where a team completes a body of work
+_Sprint :_ a unit of time measured in 1 to 4 weeks where a team completes a body of work
 
 _Kanban :_ developed by Toyota, which uses a board to manage work o give participants a view of work which is pulled as capacity permits, rather than work being pushed and tracking a backlog, what is in progress, what is blocked from progress, and what is completed
 
@@ -37,18 +37,17 @@ _Iteration :_ a protocol that releases an item and through critique, improves an
 
 **The Work**
 
-_Decompose :_ break a project into epics (body of work) and then into stories
+_Burndown :_ the backlog that is tracked over time and monitors what is completed  
+
+_Epic :_ a large body of work that may take several sprints to complete
+
+_Decompose :_ break a project into epics (body of work) and then into stories  
+
+_Retrospective :_ a meeting that's held at the end of a sprint for the team reflects on what happened in the iteration and identifies actions for improvement going forward.  
+
+_Story :_ describes the type of user, what they want and why. A user story helps to create a simplified description of a requirement. Acceptance Criteria - Defines how a story is completed and done
 
 _Story Estimation_ sizing a story based on how much effort it will take a team to complete it (this can include team skills, time, resources or other factors)
-
-_Epic : _ a large body of work that may take several sprints to complete
-
-_Story : _ describes the type of user, what they want and why. A user story helps to create a simplified description of a requirement. Acceptance Criteria - Defines how a story is completed and done
-
-_Burndown : _ the backlog that is tracked over time and monitors what is completed
-
-_Retrospective : _ a meeting that's held at the end of an sprint for the team reflects on what happened in the iteration and identifies actions for improvement going forward.
-
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 # **Git Hub Terminology**
@@ -67,17 +66,19 @@ _Backlog Pipeline :_ items without a milestone are your ‘product backlog’ �
 _Sprint Backlog :_ a group of Issues your team has committed to accomplish in the next 2-week timeframe (or the timeframe you use to define your own iterations).
 
 
-**The Work**
+**The Work**  
 
-_Issue :_ this is a task that can be a story, and has key data on the people doing the work, the milestones, and other key information. It also supports discussions on that task. Issues can be tagged and closed.
+_Commit :_ when you write a response in an issue
 
-_Pulling : _ someone else reviewing a push and pulling it into their repository. It’s important to provide as much useful information and a rationale for why you’re making this Pull Request in the first place. The project owner needs to be able to determine whether your change is as useful to everyone as you think it is.
+_Issue :_ this is a task that can be a story, and has key data on the people doing the work, the milestones, and other key information. It also supports discussions on that task. Issues can be tagged and closed.  
 
-_Fork : _ you may find yourself wanting to contribute to someone else’s project so you can produce a personal copy of someone else’s project and bridge between the original repository and your personal copy. You can submit Pull Requests to help make other people’s projects better by offering your changes up to the original project. Forking is at the core of social coding at GitHub.
+_Fork :_ you may find yourself wanting to contribute to someone else’s project so you can produce a personal copy of someone else’s project and bridge between the original repository and your personal copy. You can submit Pull Requests to help make other people’s projects better by offering your changes up to the original project. Forking is at the core of social coding at GitHub.
+
+_Pulling :_ someone else reviewing a push and pulling it into their repository. It’s important to provide as much useful information and a rationale for why you’re making this Pull Request in the first place. The project owner needs to be able to determine whether your change is as useful to everyone as you think it is.
 
 _Pull Requests : _ proposing your changes and requesting that someone review and pull in your contribution and merge them into their branch.
 
-_Pushing : _ when you’re ready to submit your changes, stage and commit your changes
+_Pushing :_ when you’re ready to submit your changes, stage and commit your changes
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 # **ZenHub Terminology**
