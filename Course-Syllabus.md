@@ -1,4 +1,6 @@
-Special Topics: Agile Culture - 27518 - IDX 597Thursdays from 06:00-09:00 pmRoom 227, Kaplan Center
+Special Topics: Agile Culture - 27518 - IDX 597
+Thursdays from 06:00-09:00 pm
+Room 227, Kaplan Center
 Adam Kallish, Instructor
 akallish.id.iit.edu
 312.560.0954 cell
