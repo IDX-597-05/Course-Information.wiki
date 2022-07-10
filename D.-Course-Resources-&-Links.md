@@ -33,6 +33,6 @@ F2022_AgiletoDesignOutcomes
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **GitHub**
 
-* Team 01 Repository
+* [Team 01 Repository](https://github.com/IDX-597-05/F2022_Team1)
 * Team 02 Repository
 * Team 03 Repository
