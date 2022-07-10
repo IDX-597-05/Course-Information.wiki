@@ -1,8 +1,8 @@
-Special Topics: Agile Culture - 27518 - IDX 597
-Thursdays from 06:00-09:00 pm
-Room 227, Kaplan Center
-Adam Kallish, Instructor
-akallish.id.iit.edu
+**Special Topics: Agile Culture - 27518 - IDX 597**  
+Thursdays from 06:00-09:00 pm  
+Room 227, Kaplan Center  
+Adam Kallish, Instructor  
+akallish.id.iit.edu  
 312.560.0954 cell
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
@@ -65,7 +65,8 @@ All of these platforms are instrumented meaning that every time a student does s
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **If Adam Travels**
 
-I may need to travel and we will meet via Zoom during our synchronous class time. I will Slack the class when I will be out of town.  [https://iit-edu.zoom.us/j/2511999509](https://iit-edu.zoom.us/j/2511999509) Passcode : 680391
+I may need to travel and we will meet via Zoom during our synchronous class time. I will Slack the class when I will be out of town.  
+[https://iit-edu.zoom.us/j/2511999509](https://iit-edu.zoom.us/j/2511999509) Passcode : 680391
 
 Log in five minutes before the start of class. We will meet collectively, and then we will meet in team rooms. I will go from team room to team room to help teams improve their thinking and concepts done during the week. The other teams will work virtually through their Zoom room.
 
@@ -74,11 +75,12 @@ Format & Grading
 
 As graduate students, I expect each of you to be professional, motivated, and follow-through on all commitments to make this course a success.
 
-Completion of weekly tasks - 50%
-Use of Mural Git Hub, Zenhub - 10%
-Innovative uses of digital tools to meet team goals - 10%
-Class Participation - 30%
-Two missed class will result in a reduction in one letter grade.
+* Completion of weekly tasks - 50%
+* Use of Mural Git Hub, Zenhub - 10%
+* Innovative uses of digital tools to meet team goals - 10%
+* Class Participation - 30%  
+
+Two missed classes will result in a reduction in one letter grade.  
 _four late incidents without warning will result in a reduction in one letter grade. _
 
 One big thing I have seen in classes is students coming late into class. This will not be acceptable and ruins the class for everyone else. You are expected to show up a few minutes BEFORE class starts.
