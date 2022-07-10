@@ -27,5 +27,5 @@ The Institute of Design instills in its students to think strategically about a 
 * Weeks 12 to 16 : Developing a minimum viable prototype
 
 **Enrollment Criteria**
-• Second-year graduate students preferred
-• Completed Analysis & Synthesis strongly suggested
+* Second-year graduate students preferred
+* Completed Analysis & Synthesis strongly suggested
