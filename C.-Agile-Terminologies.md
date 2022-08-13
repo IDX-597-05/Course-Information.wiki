@@ -76,7 +76,7 @@ _Fork :_ you may find yourself wanting to contribute to someone else’s project
 
 _Pulling :_ someone else reviewing a push and pulling it into their repository. It’s important to provide as much useful information and a rationale for why you’re making this Pull Request in the first place. The project owner needs to be able to determine whether your change is as useful to everyone as you think it is.
 
-_Pull Requests : _ proposing your changes and requesting that someone review and pull in your contribution and merge them into their branch.
+_Pull Requests :_ proposing your changes and requesting that someone review and pull in your contribution and merge them into their branch.
 
 _Pushing :_ when you’re ready to submit your changes, stage and commit your changes
 
@@ -92,16 +92,16 @@ _Task board (or "board") :_ how a team views, prioritizes, and manages their pro
 
 **The Work**
 
-_Pipelines : _ are columns on the task board that organize a teams issues (tasks). Issues move between pipelines from left to right as they progress through the development cycle.
+_Pipelines :_ are columns on the task board that organize a teams issues (tasks). Issues move between pipelines from left to right as they progress through the development cycle.
 
-_Epics : _ is a body of work. You can associate specific task numbers to an epic and sort by epic on the Kanban
+_Epics :_ is a body of work. You can associate specific task numbers to an epic and sort by epic on the Kanban
 
-_Labels : _ are the tagging system used to convey more information about each issue and they can be filtered by label.
+_Labels :_ are the tagging system used to convey more information about each issue and they can be filtered by label.
 
-_Milestone : _ sprint in GitHub
+_Milestone :_ sprint in GitHub
 
 _Product Backlog :_ master story List in GitHub
 
 _User Stories :_ GitHub issues
 
-_Story Point Estimates : _ the way teams size the difficulty of a story could affect the velocity of completion. 1, 2, 3, 5, 8, 13, 21, and 40 are the standard numbers.
+_Story Point Estimates :_ the way teams size the difficulty of a story could affect the velocity of completion. 1, 2, 3, 5, 8, 13, 21, and 40 are the standard numbers.
