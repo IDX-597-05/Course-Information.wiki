@@ -1,1 +1,1 @@
-© 2022 Trope Collaborative and referenced authors and companies
+© 2023 Trope Collaborative and referenced authors and companies
