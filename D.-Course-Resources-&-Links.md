@@ -26,9 +26,9 @@ S2024_AgiletoDesignOutcomes
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **ZenHub**
 
-* [Team 01 Kanban](https://app.zenhub.com/workspaces/s2024-agile-for-design-outcomes-65985244f9a2be0035de3f29/board)
+[Team 01 Kanban](https://app.zenhub.com/workspaces/s2024-agile-for-design-outcomes-65985244f9a2be0035de3f29/board)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **GitHub**
 
-* [Team 01 Repository](https://github.com/IDX-597-05/S2024_Team_01)
+[Team 01 Repository](https://github.com/IDX-597-05/S2024_Team_01)
