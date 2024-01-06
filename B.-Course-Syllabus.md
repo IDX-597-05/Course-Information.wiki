@@ -25,30 +25,31 @@ So each week, there will be:
 **Schedule**
 
 **Module 01 : Exploring and reframing a problem**
-* Week 01 : January 18
-* Week 02 : January 25
-* Week 03 : February 01
-* Week 04 : February 08
+* Week 01 : January 17
+* Week 02 : January 24
+* Week 03 : January 31
+* Week 04 : February 07
+* Week 05 : February 14
 
 **Module 02 : Defining a minimum viable solution and roadmap**
-* Week 05 : February 15
-* Week 06 : February 22
-* Week 07 : March 01 
+* Week 06 : February 21
+* Week 07 : February 28 
+
+**Spring Break
+* Week 08 : March 06
 
 **Module 03 : Creating a prioritized backlog of work**
-* Week 07 : March 01
-* Week 08 : March 08 (No Class)
-* Week 09 : March 15 (No Class)
+* Week 09 : March 13
+* Week 10 : March 20
+* Week 11 : March 27
 
 **Module 04 : Developing a minimum viable prototype**
-* Week 10 : March 22
-* Week 11 : March 29
-* Week 12 : April 05
-* Week 13 : April 12
-* Week 04 : April 19
-* Week 15 : April 25
+* Week 12 : April 03
+* Week 13 : April 10
+* Week 04 : April 17
+* Week 15 : April 24
 
-**Week 16 : May 03 Presentations**
+**Week 16 : May 01 Presentations**
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Digital Platforms** (desktop & mobile)
@@ -66,7 +67,7 @@ All these platforms are instrumented, meaning that every time a student does som
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **If Adam Travels**
 
-I may need to travel, and we will meet via Zoom during our synchronous class time. I will Slack the class when I will be out of town.  
+I may need to travel overseas, and we will meet via Zoom during our synchronous class time. I will Slack the class when I will be out of town.  
 [https://iit-edu.zoom.us/j/2511999509](https://iit-edu.zoom.us/j/2511999509) Passcode : 680391
 
 Log in five minutes before the start of class. We will meet collectively, and then we will meet in team rooms. I will go from team room to team room to help teams improve their thinking and concepts during the week. The other teams will work virtually through their Zoom room.
@@ -84,5 +85,5 @@ As graduate students, I expect you to be professional, motivated and follow thro
 Two missed classes will result in a reduction in one letter grade.  
 _four late incidents without warning will result in a decrease in one letter grade. _
 
-One big thing I have seen in classes is students coming late to class. This will not be accepted and will ruin the course for everyone else. You will need to show up a few minutes before class starts.
+**One big thing I have seen in classes is students coming late to class.** This will not be accepted and will ruin the course for everyone else. You will need to show up a few minutes before class starts.
 
