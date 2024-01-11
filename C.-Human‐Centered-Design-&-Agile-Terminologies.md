@@ -1,5 +1,24 @@
-## Agile culture uses agile methods, a series of daily practices that allow open communication, and collaboration and increase chances for a predictable velocity of a team to complete the work so it can be released. Agile teams use GitHub to create team repositories to decompose work into a prioritized backlog of work into small achievable tasks. The use of a Kanban is a way for a team to pull tasks, and move the tasks from in progress to complete on a daily basis.
 ## It is expected that all students be familiar with all terms listed as they will be referred to throughout the course
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+## **Business and HCD Terms**
+
+_Strategy_ is the marshaling of social, political and economic resources for competitive advantage. Strategy is expressed through goals and objectives then uses planning to achieve them and course corrects as new data and “realities of action” are understood.
+
+_Innovation_ is the ability to come up with new value through an idea or framework that improves the quantity, quality, and variety of benefits and with greater efficiency. Invention is the hard business of making something that has to deal with the physics of how things work that create utility value and can eventually be patented. 
+
+_An experience_ is the ability of an individual or group to achieve a goal through a series of key moments over time. An experience addresses anticipation, interactions and transactions that shape wants, needs, desires and outcomes that provide consistent differentiable value in reaching their goal.
+
+_Design Thinking_ is a humanistic multidisciplinary exploration-based framework that channels desire, curiosity, experience, belief, and opinion to reframe shared understanding. This is accomplished through a series of adaptive, iterative, and outcomes-focused methods and protocols. Core and adjacent issues are identified and prioritized through the art of the possible to define a reframed integrated response with greater value to change the status-quo over time become viable.
+
+_Human-Centered Design_ is an approach that emphasizes specific users or group wants and needs and how to channel intrinsic motivations and extrinsic incentives maximize human potential. This is accomplished by directly collaborating with impacted stakeholders to explore and ideate purpose, meaning and relationships between people, environments, objects, messages and systems to enhance their sense of agency.
+
+_Service Design_ focuses on the planning and organization of people, communication, infrastructure, and material components that define the qualities/attributes of physical and digital interactions to build trusting relationships. It can re-organize activities performed by an existing service provider or redesign time and place in which customers come in contact with the service through Entice, Enter, Engage, Exit, Extend.
+
+_Experience Design (XD)_ is the largest context for total immersion of a particular user from how anticipation is built, to the most important interactions customers have and the memories that they form. It creates products, processes, services, events, and environments with a focus placed on human-centered social/economic systems encompassing person to physical environment, person to person, person to machine and machine-to-machine relationships.
+
+_User Experience_ was coined by Jesse James Garett of Adaptive Path. To persuade, stimulate, inform, envision, entertain, and forecast events, influencing meaning and modifying human behavior through interactions with digital systems. Informed by users articulated expectations and unarticulated needs expectations are mapped to support integrated content, features, and functions which result in positive emotional affinities between a user and an organization.
+
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 ## **Agile**
