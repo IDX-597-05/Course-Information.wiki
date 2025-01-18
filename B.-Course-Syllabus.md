@@ -1,6 +1,6 @@
-**Special Topics: Agile Culture - 27518 - IDX 597**  
+**Agile for Design Outcomes**  
 Wednesdays from 09:00am-12:00pm  
-Steelcase East, Kaplan Center  
+Room 227, Kaplan Center  
 Adam Kallish, Instructor  
 akallish.id.iit.edu  
 312.560.0954 cell
@@ -8,82 +8,70 @@ akallish.id.iit.edu
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Weekly Course Goals**
 
-I firmly believe that class time should be working time, based on the _"upside down teaching"_ model where typical lectures are provided before the class, and class time is used for collaboration. Each three-hour session will be a mixture of class discussion based on pre-class content that should be reviewed, spending individual time with each team to discuss critical issues facing a team to meet the goal of the course, and 30 minutes to reflect on the previous week's work and answer questions from the class.
+The Institute of Design inspires its students to think strategically about a situation and reframe it using specific design methods to deliver user-centered & business value. The challenge is transitioning from qualitative reframing of problems to creating a solution ready for market. This gap will be addressed by linking human-centered methods with agile practices to develop deeper, greater specificity of a solution that can be released to market :
 
-So each week, there will be:
+* Week by Week Themes: Each week, there will be four pre-class activities that each student/team will need to do by the TUESDAY before the class meeting:
+* Review online written content
+* Review videos 
+* Review week's presentation
+* To Do Exercise(s)
+* class discussion and team working time to tackle critical progress and any blockers that reduce velocity
 
-* pre-class content to be consumed and understood
-* class discussion and team working time to tackle critical progress and any blockers that reduce velocity
-* Week by Week Themes: Each week, there will be four pre-class activities that each student/team will need to do by the MONDAY before the class meeting:
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+**Use of Canvas, Slack, Mural, Git Hub and Zen Hub**
 
-1. Review online written content
-1. Review videos
-1. Review week's presentation
-1. To Do Exercise(s)
+We live in a digital world. While using actual PostIt Notes® on physical surfaces is ok, it is not easily sharable or iterated upon by people not in the physical space. A key tenet of Agile is all work is visible to all team members. For this reason, we will use Mural, GitHub, and ZenHub, key industry tools highly effective teams use. There will be no training for these tools as they are easy to use, and there are many online resources for learning specifics. I expect each student to spend time outside class learning how to use these tools.
+
+Canvas : Central nerve center for the class
+Mural : Ideation Exercises and Reflections
+Slack : Real-time communication on a variety of general team issues
+Git Hub : Team repository of stories and backlog of work and discussions of work tasks
+Zenhub : Team Kanban to be updated daily
+
+All of these platforms are instrumented, meaning that every time a student does something, the instructor is notified of what was done. This is the new world of digital platforms, so please do not freak out ;-). This is done to understand a team's velocity and to ensure that the instructor knows what work has been done, so class time is more about collaborating to improve the work.
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Schedule**
 
 **Module 01 : Exploring and reframing a problem**
-* Week 01 : January 17
-* Week 02 : January 24
-* Week 03 : January 31
-* Week 04 : February 07
-* Week 05 : February 14
+* Week 01 : January 22 = Situational Awareness
+* Week 02 : January 29 = Problem Space Definition
+* Week 03 : February 05 = Hill & Sub Hills
+* Week 04 : February 12 = Amazon Press Release
+* Week 05 : February 19 = Presentation of team POV
 
-**Module 02 : Defining a minimum viable solution and roadmap**
-* Week 06 : February 21
-* Week 07 : February 28 
+**Module 02 : Defining a Blueprint**
+* Week 06 : February 26 = Service Design Blueprint
+* Week 07 : March 05 = MVP Definition
 
 **Spring Break
-* Week 08 : March 06
+* Week 08 : March 12 
 
 **Module 03 : Creating a prioritized backlog of work**
-* Week 09 : March 13
-* Week 10 : March 20
-* Week 11 : March 27
+* Week 09 : March 19 = Story Creation
+* Week 10 : March 26 = Acceptance Criteria
+* Week 11 : April 02 = Story Sizing
 
 **Module 04 : Developing a minimum viable prototype**
-* Week 12 : April 03
-* Week 13 : April 10
-* Week 04 : April 17
-* Week 15 : April 24
+* Week 12 : April 09 = Concept Design
+* Week 13 : April 16 = Concept Design
+* Week 14 : April 23 = Detail Design
+* Week 15 : April 30 = Detail Design
 
-**Week 16 : May 01 Presentations**
-
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-**Digital Platforms** (desktop & mobile)
-
-We live in a digital world. While using actual PostIt Notes® on physical surfaces is ok, it is not easily sharable or iterated upon by people who are not present in the physical space. A fundamental tenet of Agile is all work is visible to all team members. For this reason, we will be using Mural, GitHub, and ZenHub, essential industry tools used by highly effective teams. There will be no training for these tools as they are easy to use, and there are many online resources to learn specifics. I expect each student to spend time outside class learning how to use these tools.
-
-* Blackboard : Will not use. 
-* Mural : Ideation Exercises and Reflections 
-* Slack : Real-time communication on a variety of issues 
-* Git Hub : Team repository of stories and backlog of work to be updated daily 
-* ZenHub : Team Kanban to be updated daily
-
-All these platforms are instrumented, meaning that every time a student does something, the instructor gets a notification of what was done. This is the new world of digital platforms so please do not freak out ;-). This is done to understand the velocity of a team and that the instructor knows what work has been done, so class time is more about collaborating to improve the work.
+**Week 16 : May 07 Presentations**
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-**If Adam Travels**
+Grades
 
-I may need to travel overseas, and we will meet via Zoom during our synchronous class time. I will Slack the class when I will be out of town.  
-[https://iit-edu.zoom.us/j/2511999509](https://iit-edu.zoom.us/j/2511999509) Passcode : 680391
-
-Log in five minutes before the start of class. We will meet collectively, and then we will meet in team rooms. I will go from team room to team room to help teams improve their thinking and concepts during the week. The other teams will work virtually through their Zoom room.
-
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-Format & Grading
-
-As graduate students, I expect you to be professional, motivated and follow through on all commitments to make this course successful.
+As a graduate student, I expect you to be professional, motivated, and follow through on all commitments to make this course successful. You will be graded as a team with recognition of individual contributions:
 
 * Completion of weekly tasks - 50%
-* Use of Mural Git Hub, Zenhub - 10%
+* Use of Slack, Mural Git Hub, Zenhub - 10%
 * Innovative uses of digital tools to meet team goals - 10%
-* Class Participation - 30%  
+* Class Participation - 30%
 
-Two missed classes will result in a reduction in one letter grade.  
-_four late incidents without warning will result in a decrease in one letter grade. _
+Two missed classes will result in a reduction in one letter grade.
+Two late incidents without warning will result in a reduction in one letter grade. 
 
 **One big thing I have seen in classes is students coming late to class.** This will not be accepted and will ruin the course for everyone else. You will need to show up a few minutes before class starts.
 
