@@ -1,13 +1,6 @@
 # The following are platform tool links:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-**OneDrive**  
-
-[Main Class Drive](https://iit0-my.sharepoint.com/:f:/r/personal/akallish_id_iit_edu/Documents/S2025%20Agile%20for%20Design%20Outcomes?csf=1&web=1&e=aoBSxg)
-
-
-- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Canvas**  
  
 [Link to Canvas](https://iit.instructure.com/courses/11590)
