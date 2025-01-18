@@ -24,5 +24,5 @@
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **GitHub**
 
-[Team 01 Repository](https://github.com/IDX-597-05/S2025_Team01)
+[Team 01 Repository](https://github.com/IDX-597-05/S2025_Team01)  
 [Team 02 Repository](https://github.com/IDX-597-05/S2025_Team02)
