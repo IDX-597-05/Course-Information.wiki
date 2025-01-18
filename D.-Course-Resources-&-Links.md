@@ -1,34 +1,35 @@
 # The following are platform tool links:
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-**Zoom**
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
+**OneDrive**  
 
-[https://iit-edu.zoom.us/j/2511999509 ](https://iit-edu.zoom.us/j/2511999509 )  
-Passcode : 680391
+[Main Class Drive](https://iit0-my.sharepoint.com/:f:/r/personal/akallish_id_iit_edu/Documents/S2025%20Agile%20for%20Design%20Outcomes?csf=1&web=1&e=aoBSxg)
 
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-**Slack**  
-
-S2024_AgiletoDesignOutcomes  
-[Link to join Slack](https://f2022agiletod-gjf4591.slack.com)
+**Canvas**  
+ 
+[Link to Canvas](https://iit.instructure.com/courses/11590)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
-**GDrive**  
+**OneDrive**  
 
-[Main Class Drive](https://drive.google.com/drive/folders/1b5Rs3u3CSPgejpQYI9kFrt2LhNodK946?usp=drive_link)
+[Main Class Drive](https://iit0-my.sharepoint.com/:f:/r/personal/akallish_id_iit_edu/Documents/S2025%20Agile%20for%20Design%20Outcomes?csf=1&web=1&e=aoBSxg)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **Mural**
 
-[Mural Spaces](https://app.mural.co/invitation/room/1702838858110?code=f003ec877f184672a828d0b58e4157a9&sender=akallish5022)
+[Mural Spaces](https://app.mural.co/t/idx59705f20224885/r/1734146406756978)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **ZenHub**
 
-[Team 01 Kanban](https://app.zenhub.com/workspaces/s2024-agile-for-design-outcomes-65985244f9a2be0035de3f29/board)
+[Team 01 Kanban](https://app.zenhub.com/workspaces/spring-2025-team-01-677d5d3d96c1f9002fe9eebc/board)
+[Team 02 Kanban](https://app.zenhub.com/workspaces/spring-2025-team-02-677d5e7c94605a003563b185/board)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **GitHub**
 
-[Team 01 Repository](https://github.com/IDX-597-05/S2024_Team_01)
+[Team 01 Repository](https://github.com/IDX-597-05/S2025_Team01)
+[Team 02 Repository](https://github.com/IDX-597-05/S2025_Team02)
