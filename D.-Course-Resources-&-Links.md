@@ -18,7 +18,8 @@
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **ZenHub**
 
-[Team 01 Kanban](https://app.zenhub.com/workspaces/spring-2025-team-01-677d5d3d96c1f9002fe9eebc/board)[Team 02 Kanban](https://app.zenhub.com/workspaces/spring-2025-team-02-677d5e7c94605a003563b185/board)
+[Team 01 Kanban](https://app.zenhub.com/workspaces/spring-2025-team-01-677d5d3d96c1f9002fe9eebc/board)  
+[Team 02 Kanban](https://app.zenhub.com/workspaces/spring-2025-team-02-677d5e7c94605a003563b185/board)
 
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 **GitHub**
