@@ -47,8 +47,7 @@ All of these platforms are instrumented, meaning that every time a student does 
 **Module 03 : Creating a prioritized backlog of work**
 * Week 08  : March 12 (this is makeup week)  = Story Creation
 
-**Spring Break
-* Week 09 : March 12 
+**Spring Break = Week 09 : March 12 
 
 * Week 10 : March 26 = Acceptance Criteria
 * Week 11 : April 02 = Story Sizing
