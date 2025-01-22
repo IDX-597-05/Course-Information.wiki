@@ -44,11 +44,12 @@ All of these platforms are instrumented, meaning that every time a student does 
 * Week 06 : February 26 = Service Design Blueprint
 * Week 07 : March 05 = MVP Definition
 
-**Spring Break
-* Week 08 : March 12 
-
 **Module 03 : Creating a prioritized backlog of work**
-* Week 09 : March 19 = Story Creation
+* Week 08  : March 12 (this is makeup week)  = Story Creation
+
+**Spring Break
+* Week 09 : March 12 
+
 * Week 10 : March 26 = Acceptance Criteria
 * Week 11 : April 02 = Story Sizing
 
