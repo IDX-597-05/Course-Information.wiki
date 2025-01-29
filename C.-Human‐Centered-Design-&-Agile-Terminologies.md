@@ -62,6 +62,8 @@ _Epic :_ a large body of work that may take several sprints to complete
 
 _Decompose :_ break a project into epics (body of work) and then into stories  
 
+_Trace : The act of connecting the smallest unit of work back to the purpose of a project.
+
 _Retrospective :_ a meeting that's held at the end of a sprint for the team reflects on what happened in the iteration and identifies actions for improvement going forward.  
 
 _Story :_ describes the type of user, what they want and why. A user story helps to create a simplified description of a requirement. Acceptance Criteria - Defines how a story is completed and done
