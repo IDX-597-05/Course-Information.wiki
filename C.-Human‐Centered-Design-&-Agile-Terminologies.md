@@ -80,7 +80,7 @@ _Repository :_ a repository is usually used to organize a single project
 
 _Backlog :_ the backlog sets the priorities for the agile program. The team includes all work items in the backlog: new features, bugs, enhancements, technical or architectural tasks, etc. The product owner prioritizes the work on the backlog for the engineering team. The development team then uses the prioritized backlog as its single source of truth for what work needs to be done.
 
-_Backlog Pipeline :_ items without a milestone are your ‘product backlog’ – these are things you’ll eventually tackle but aren't part of your next immediate Sprint of work
+_Icebox Pipeline :_ items without a milestone are your ‘product backlog’ – these are things you’ll eventually tackle but aren't part of your next immediate Sprint of work
 
 _Sprint Backlog :_ a group of Issues your team has committed to accomplish in the next 2-week timeframe (or the timeframe you use to define your own iterations).
 
